@@ -1,20 +1,33 @@
-Hello, welcome to my profile! ✦
-Economics student | Data & Technology enthusiast
 
-About me
+# Olá! Seja bem-vindo(a) ao meu perfil. ✦
 
-I'm a Economics student interested in financial markets, data analysis and technology.
+**Julia Fernanda**  
+Estudante de Ciências Econômicas | Explorando Dados, Programação e Tecnologia Financeira.
 
-Currently exploring how programming and data can contribute to financial analysis and process automation.
+---
 
-Currently learning
-Python
-SQL
-Excel
-Power BI
+## ✦ Sobre mim
 
-Interests ♡
+Sou estudante de Ciências Econômicas e tenho interesse em mercados financeiros, análise de dados e tecnologia.
 
-Financial markets · Data analytics · Technology · Economics
+Estou explorando como a programação e os dados podem contribuir para análises financeiras, automação de processos e resolução de problemas.
 
-Learning, building and improving every day  
+## ✦ Atualmente aprendendo
+
+- Python
+- SQL
+- Excel
+- Power BI
+
+## ✦ Interesses
+
+- Economia e mercados financeiros
+- Análise de dados
+- Tecnologia e programação
+- Finanças e automação
+
+---
+
+<p align="center">
+  Aprender, construir e evoluir todos os dias. ♡
+</p>
